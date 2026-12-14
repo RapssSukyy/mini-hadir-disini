@@ -1,5 +1,7 @@
 # Mini Hadir diSini
 
+[![Laravel tests](https://github.com/RapssSukyy/mini-hadir-disini/actions/workflows/laravel-tests.yml/badge.svg)](https://github.com/RapssSukyy/mini-hadir-disini/actions/workflows/laravel-tests.yml)
+
 Mini Hadir diSini adalah aplikasi absensi harian untuk UMKM dan komunitas. Admin dapat mengelola anggota, mencatat jam masuk dan pulang dalam WIB, serta mengunduh rekap kehadiran untuk periode yang dipilih.
 
 ![Dashboard absensi desktop dengan data anggota fiktif](docs/screenshots/desktop-absensi.png)
@@ -83,6 +85,8 @@ Pada database kosong, seeder menambahkan 12 anggota fiktif. Pada tanggal saat se
 ```sh
 php artisan test
 ```
+
+GitHub Actions menjalankan pengujian secara otomatis pada push ke `main` dan pull request. [Lihat hasil CI](https://github.com/RapssSukyy/mini-hadir-disini/actions/workflows/laravel-tests.yml).
 
 Suite Laravel memakai SQLite in-memory melalui `phpunit.xml` dan memerlukan ekstensi `pdo_sqlite`. Cakupannya meliputi autentikasi, pengelolaan anggota, absensi WIB, filter dan ekspor XLSX, serta pengulangan seeder.
 
